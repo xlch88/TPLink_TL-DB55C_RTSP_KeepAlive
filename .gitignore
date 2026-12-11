@@ -1,0 +1,10 @@
+# 本机保存的门铃登录凭据（切勿提交！）
+.tpauth
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

@@ -1,0 +1,262 @@
+[    0.225931] i2c i2c-1: --I2C pio write wait timeout
+[    1.307491] i2c i2c-1: --I2C pio write wait timeout
+[    2.307488] i2c i2c-1: --I2C pio write wait timeout
+create son pid=91, process=/sbin/insmod
+create son pid=0, process=/sbin/insmod
+process=/sbin/insmod
+monitor father collect son pid=91
+create son pid=92, process=mknod
+create son pid=0, process=mknod
+process=mknod
+mknod: /dev/console: File exists
+monitor father collect son pid=92
+create son pid=93, process=/bin/main
+create son pid=0, process=/bin/main
+process=/bin/main
+create son pid=94, process=/bin/ash
+create son pid=95, process=/sbin/sysctl
+create son pid=0, process=/bin/ash
+[preinit_run_process][228], /bin/ash init session
+tty name: /dev/ttyS1
+process=/bin/ash
+
+
+BusyBox v1.19.4 (2024-03-07 16:58:35 CST) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+create son pid=0, process=/sbin/sysctl
+process=/sbin/sysctl
+kernel.panic = 3
+net.ipv4.conf.default.arp_ignore = 1
+net.ipv4.conf.all.arp_ignore = 1
+net.ipv4.ip_forward = 0
+net.ipv4.icmp_echo_ignore_broadcasts = 1
+net.ipv4.icmp_ignore_bogus_error_responses = 1
+net.ipv4.tcp_ecn = 0
+net.ipv4.tcp_fin_timeout = 30
+net.ipv4.tcp_keepalive_time = 120
+net.ipv4.tcp_timestamps = 1
+net.ipv4.tcp_sack = 1
+net.ipv4.tcp_dsack = 1
+detect main sensor sc2336 failed.
+net.ipv4.ip_local_port_range = 32768 49151
+[1970-01-01 08:00:04] preinit_main():468 - [NVMP]Fail to register final_stage
+vm.overcommit_memory = 1
+vm.overcommit_ratio = 50
+vm.min_free_kbytes = 598
+vm.dirty_background_ratio = 2
+vm.dirty_expire_centisecs = 500
+vm.dirty_ratio = 2
+vm.dirty_writeback_centisecs = 100
+vm.admin_reserve_kbytes = 0
+    SSSSSSSSSSSSSSSS      LLLLLLLLLLLLLL              PPPPPPPPPPPPPPPPPPPPPP
+  SSSSSSSSSSSSSSSSSS      LLLLLLLLLLLLLL              PPPPPPPPPPPPPPPPPPPPPPPP
+SSSSSS        SSSSSSSS        LLLLLL                      PPPPPP        PPPPPPPP
+SSSSSS          SSSSSS        LLLLLL                      PPPPPP          PPPPPP
+SSSSSSSS          SSSS        LLLLLL                      PPPPPP          PPPPPP
+  SSSSSSSSSSSSSS              LLLLLL                      PPPPPP        PPPPPPPP
+    SSSSSSSSSSSSSSSS          LLLLLL                      PPPPPPPPPPPPPPPPPPPP
+        SSSSSSSSSSSSSS        LLLLLL                      PPPPPPPPPPPPPPPP
+SSSS          SSSSSSSSSS      LLLLLL            LL        PPPPPP
+SSSSSS            SSSSSS      LLLLLL          LLLLLL      PPPPPP
+SSSSSSSS          SSSSSS      LLLLLL          LLLL        PPPPPP
+  SSSSSSSS      SSSSSSSS      LLLLLL      LLLLLLLL        PPPPPP
+  SSSSSSSSSSSSSSSSSSSS    LLLLLLLLLLLLLLLLLLLLLLLL    PPPPPPPPPPPPPP
+  SSSS  SSSSSSSSSS        LLLLLLLLLLLLLLLLLLLLLL      PPPPPPPPPPPPPP
+-------------------------------------------------------------------------------
+SMARTs, the power to be your best! (torchlight: svn 6fcfd78a5ba1c2dae95fd1ed992a549d977e174d)
+-------------------------------------------------------------------------------
+
+
+root@(none):/# base-files/
+base-files/etc/
+base-files/etc/oem.config
+base-files/etc/isp.config
+base-files/etc/multi_sensor.config
+base-files/etc/encrypt_key
+base-files/etc/device_info.config
+base-files/etc/ams.config
+base-files/etc/audio.config
+base-files/etc/module_spec.config
+radio/
+radio/.gitkeep
+[    2.539226] SSW6XXX_SDIO mmc0:0001:1: vendor = 0x5653 device = 0x2060
+[    2.557752] SSW6XXX_SDIO mmc0:0001:1: dataIOPort 0x10000 regIOPort 0x10020
+init_vw=2304;init_vh=1296;nrvbs=2;sub_init_vw=1920;sub_init_vh=1080;sub_nrvbs=2;mode=0;sensor_num=2;sensor_mode=1;irs_gpio=70;irs_value=1;ir_mode=3;irpwm_freq=50000;irpwm_duty=100;ledpwm_freq=50000;ledpwm_duty=75;delay=50
+[    2.579735] SSW6XXX_SDIO mmc0:0001:1: dataIOPort 0x10000 regIOPort 0x10020
+[    2.582805] SSW6XXX HCI TX Task started.
+[    2.583800] /var/lib/jenkins/workspace/HZ_NVMP_LOWPOWER_NEW_MAKEFRAME_RELEASE/sdk/soc/t40x_zeratul/linux-4.4.94/drivers/net/iot/ssw6x5x/netstack/init.c: unable to open rtc device (rtc0)
+[1970-01-01 08:00:05] update_md5_in_flash():974 - [ZRT_TAG]md5 has not changed and will not be updated!
+[1970-01-01 08:00:05] load_config_file():221 - [NVMP]ds_to_multi_bin failed, module_name=dn_params
+[1970-01-01 08:00:05] load_config_file():221 - [NVMP]ds_to_multi_bin failed, module_name=motion_detection
+[1970-01-01 08:00:05] load_config_file():221 - [NVMP]ds_to_multi_bin failed, module_name=motion_detection
+[1970-01-01 08:00:05] load_config_file():221 - [NVMP]ds_to_multi_bin failed, module_name=motord
+[1970-01-01 08:00:05] lowpower_prepare_init():716 - [DB_PRE]read ratio voltage2adc from flash failed.
+[1970-01-01 08:00:05] lowpower_host_pre_info_init():546 - [DB_PRE]open [/dev/prepare_info] device failed!
+[    2.692843] gpio_ctrl_timer_probe!!!
+[    2.693394] GPIO 122 init success.
+[    2.694063] init gpio_ctrl_timer.ko success!!!
+[1970-01-01 08:00:05] osd_init():4638 - [OSD]libosd init failed.
+detect main sensor sc2336 failed.
+[1970-01-01 08:00:05] dual_sensor_video_init():371 - [MPP]venc_load_config success
+[1970-01-01 08:00:05] avts_init():2823 - [AVTS]Avdc load failed
+[1970-01-01 08:00:05] lowpower_host_pre_info_init():546 - [DB_PRE]open [/dev/prepare_info] device failed!
+[1970-01-01 08:00:05] factory_info_init():2962 - [TMPD]spec version read is 1705390091
+[1970-01-01 08:00:05] lowpower_host_pre_info_init():556 - [DB_PRE]read battery_status: 1, battery_percent: 100.
+[1970-01-01 08:00:05] lowpower_host_pre_info_init():573 - [DB_PRE]read network connect status: 3, rssi: 35.
+[1970-01-01 08:00:05] lowpower_host_pre_info_init():584 - [DB_PRE]ds read error : /cateye_gui_data/network_info
+[1970-01-01 08:00:05] init_special_url_map_list_head():1187 - [HTTPD]list_head has been initialized
+[1970-01-01 08:00:05] ds_register_action():1586 - [DS]Module [ai_cloud_assistant] not found.
+[1970-01-01 08:00:05] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[1970-01-01 08:00:05] pird_alarm_init():658 - [PIR_ALARM]support AMS_VDR_FPD_PERSON_START!
+[1970-01-01 08:00:05] pird_init_cmd():876 - [PIR_ALARM]pird_init_cmd
+[1970-01-01 08:00:05] image_light_ctrl_thread():7022 - [CAMERA]light_ctrl start loop
+[1970-01-01 08:00:05] activation_init():120 - [ACTIVATE]activation init done!
+debug_tools_init()-68 - [DEBUG_TOOLS]debug_tools init over.
+[2024-03-07 17:03:13] libimage_light_ctrl_init():7062 - [CAMERA]libimage_light_ctrl is already inited
+loop_cnt = 36, start fast encode.[2024-03-07 17:03:13] fast_encode_osd_start():3091 - [CAMERA]fast_encode_osd_start main error
+
+fast_encode_delay_start_thread exit.[2024-03-07 17:03:13] ds_load_usr_cfg():1945 - [DS]donnt need copy to UC[1]
+[2024-03-07 17:03:13] get_wakeup_source():378 - [DB_PRE]wakeup_source[8] read
+[2024-03-07 17:03:13] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[2024-03-07 17:03:13] lowpower_init_led_gpio():471 - [DB_PRE]insmod /lib/modules/4.4.94/gpio.ko LED_1_GPIO=70 LED_1_ACTIVE_LOW=0 LED_1_DEFAULT_ON=1
+[2024-03-07 17:03:13] lowpower_rtsp_pre_sdp_init():883 - [DB_PRE]write pre sdp data succeed!
+[2024-03-07 17:03:13] lowpower_manager_start():1354 - [LOW_POWER]send low_power status 4 to IoT.
+[2024-03-07 17:03:13] icomm_sta_connect():1310 - Set Wifi Successed!!!!
+
+[2024-03-07 17:03:13] lowpower_load_and_update_vendor_info():632 - [CBIZ]not link up, no update vendor info.
+[2024-03-07 17:03:13] cstg_register_cb():4071 - [CSTG]cstg register avdm video block callback failed
+[2024-03-07 17:03:13] mpcs_start():3256 - [MPCS]avdm_register_unit_callback fail.
+[2024-03-07 17:03:13] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[2024-03-07 17:03:13] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[2024-03-07 17:03:13] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[2024-03-07 17:03:13] people_visit_face_result_thd_func():302 - [PEOPLE_VISIT] [ERROR]bq_attach failed, wait 100ms to retry.
+[2024-03-07 17:03:13] camera_init_led_pwm():313 - [CAMERA]led pwm inited already!
+[2024-03-07 17:03:13] dn_switch_init():1456 - [AMS]dn_switch,choose WL algorithm
+[2024-03-07 17:03:13] dn_switch_init():1568 - [AMS][DN_SWITCH]aeawb create video handler error
+
+[dms_detach_event()]:[1083]: handler->id[10000] msg[33268] handler[0x47a8d4] not found!
+[dms_detach_event()]:[1083]: handler->id[10000] msg[33269] handler[0x47a93c] not found!
+[dms_detach_event()]:[1083]: handler->id[10000] msg[32806] handler[0x479fec] not found!
+[dms_detach_event()]:[1083]: handler->id[10000] msg[38154] handler[0x479d74] not found!
+[dms_detach_event()]:[1083]: handler->id[10000] msg[36] handler[0x47b3dc] not found!
+[dms_detach_event()]:[1083]: handler->id[10000] msg[33318] handler[0x4ae438] not found!
+[2024-03-07 17:03:13] hd_vframe_init():1524 - [AMS]Video frame create handler error.
+[2024-03-07 17:03:13] fs_init():2087 - [AMS]fs_sys_config.min_yuv2jpg_width = 0, 0 means no limit
+[2024-03-07 17:03:13] ds_register_activation_status():1945 - [DS]activation status 2
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1708 - port is 0, connect_status is 0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1709 - ip is 0, sta_netmask is 0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1710 - sta_gateway_addr is 0, connect_status is 1e9a8c0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1711 - port is 20, connect_status is 216
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1712 - rssi is 35(100 %).
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1719 - WLAN_STA_DISCONNECTED
+
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1708 - port is 0, connect_status is 4
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1709 - ip is 0, sta_netmask is 0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1710 - sta_gateway_addr is 0, connect_status is 1e9a8c0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1711 - port is 20, connect_status is 216
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1712 - rssi is 0(100 %).
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1764 - WLAN_STA_PASSWORD_ERR
+
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1708 - port is 0, connect_status is 0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1709 - ip is 0, sta_netmask is 0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1710 - sta_gateway_addr is 0, connect_status is 1e9a8c0
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1711 - port is 20, connect_status is 216
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1712 - rssi is 0(100 %).
+[2024-03-07 17:03:13] icomm_sta_set_connect_status():1719 - WLAN_STA_DISCONNECTED
+
+[2024-03-07 17:03:13] cloudcache_get_activation_status():1447 - [CloudClient]get activation status 1.
+[2024-03-07 17:03:13] check_battery_cond_cb():181 - check_battery_cond_cb.
+[2024-03-07 17:03:13] check_battery_cond_cb():191 - battery cond is not ready, recheck later.
+[2024-03-07 17:03:13] update_battery_setting_to_wifi():482 - update battery_setting, low_percent=20, normal_percent=20.
+########## pird recv pir det msg from 7682 ########
+########## pird recv pir det msg from 7682 ########
+########## pird recv pir det msg from 7682 ########
+########## pird recv pir det msg from 7682 ########
+st_ao_set_attr.numPerFrm:320 samplerate:8000
+[2024-03-07 17:03:13] cloudcache_config_get_connect_config_handle():1359 - [CloudClient]recv cloud_cache msg. link_status: 0, configUpdated: 0, needReportShadow: 0.
+[2024-03-07 17:03:13] lowpower_mcu_sync_cfg_response_handler():318 - [LOW_POWER]mcu sync config succeed
+[2024-03-07 17:03:13] lowpower_mcu_upgrade_response_handler():476 - [LOW_POWER]recv resp from wifi, error code:[0]!
+[2024-03-07 17:03:13] lowpower_mcu_save_fw_id():185 - write mcu device firmware ID to ds OK.
+
+[2024-03-07 17:03:13] lowpower_mcu_upgrade_response_handler():476 - [LOW_POWER]recv resp from wifi, error code:[0]!
+[2024-03-07 17:03:13] lowpower_mcu_upgrade_do_cur_stage_work():446 - [LOW_POWER]mcu upgrade over, res:[success]!
+[2024-03-07 17:03:13] wifi_battery_power_callback():81 - receive battery info: power_left = 100, charge_status = 1, utc_time = 0
+[2024-03-07 17:03:13] auplay_reload():674 - [AMS]reset error: args/ context is null, or should be init first.
+[2024-03-07 17:03:13] auplay_reload():947 - [AMS]auplay reload FAILED.
+[2024-03-07 17:03:13] eq_agc_reload():187 - ERROR: reload failed
+[2024-03-07 17:03:13] _init_params():883 - ERROR: Reload EQ and AGC param failed
+[2024-03-07 17:03:13] play_system_state_audio_ex():865 - [SPEAKER]play_system_state_audio_ex: init audio play context fail
+
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1708 - port is 0, connect_status is 3
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1709 - ip is 38e9a8c0, sta_netmask is ffffff
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1710 - sta_gateway_addr is 1e9a8c0, connect_status is 1e9a8c0
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1711 - port is 20, connect_status is 216
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1712 - rssi is 0(100 %).
+[2024-03-07 17:03:14] icomm_sta_set_connect_status():1723 - WLAN_STA_CONNECTED
+
+[2024-03-07 17:03:14] lowpower_onboarding_keep_alive_handle():362 - [LOW_POWER]LED state is 1
+[2024-03-07 17:03:14] cbiz_reload():693 - [CBIZ]link up reload, update vendor info.
+[2024-03-07 17:03:14] report_upload_quality():518 - [CSTG]No upload quality statistic to report.
+
+[2024-03-07 17:03:14] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2024-03-07 17:03:14] report_upload_quality():518 - [CSTG]No upload quality statistic to report.
+
+add package code_type 2 addr 0x1050f50
+av_codec = 2
+[2024-03-07 17:03:15] lowpower_update_token_cb():751 - [CBIZ]lowpower need update ipc.storage biz token.
+[2024-03-07 17:03:15] lowpower_update_token_cb():751 - [CBIZ]lowpower need update ipc.visit biz token.
+[2024-03-07 17:03:15] lowpower_update_token_cb():751 - [CBIZ]lowpower need update ipc.ring biz token.
+[2024-03-07 17:03:15] lowpower_update_token_cb():768 - [CBIZ]lowpower need update device token.
+[2024-03-07 17:03:15] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2024-03-07 17:03:16] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:03] doorbell_ntp_timer():201 - [DB_CLIENT]time is 1766319723 sec
+[2025-12-21 20:22:03] doorbell_ntp_timer():201 - [DB_CLIENT]time is 1766319723 sec
+[2025-12-21 20:22:03] cloudcache_config_get_connect_config_handle():1359 - [CloudClient]recv cloud_cache msg. link_status: 0, configUpdated: 0, needReportShadow: 0.
+[2025-12-21 20:22:03] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:04] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_storage_biz_token at timestamp 1766319724 and expire 1814400.
+[2025-12-21 20:22:04] check_battery_cond_cb():181 - check_battery_cond_cb.
+[2025-12-21 20:22:04] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:04] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_visit_biz_token at timestamp 1766319724 and expire 1814400.
+
+root@(none):/#
+root@(none):/# [2025-12-21 20:22:05] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_ring_biz_token at timestamp 1766319725 and expire 1814400.
+
+root@(none):/#
+root@(none):/#
+root@(none):/# [2025-12-21 20:22:05] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:05] sntpc_sock_handle():339 - [SNTPC]sntpc time not update, diff is -1
+h########## pird recv pir det msg from 7682 ########
+elp
+cmd not supported under protected environment
+root@(none):/# ########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:06] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:06] cloudcache_config_get_connect_config_handle():1359 - [CloudClient]recv cloud_cache msg. link_status: 1, configUpdated: 0, needReportShadow: 0.
+go[2025-12-21 20:22:07] cbiz_save_device_token():375 - [CBIZ]save ipc_biztoken_device_token at timestamp 1766319727 and expire 2136431.
+a########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:07] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_visit_biz_token at timestamp 1766319727 and expire 1814400.
+sh[2025-12-21 20:22:07] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_ring_biz_token at timestamp 1766319727 and expire 1814400.
+[2025-12-21 20:22:07] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:07] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_msg_biz_token at timestamp 1766319727 and expire 1814400.
+
+==========================================================================
+
+  Sign   String:          KOCLLJDNIZXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+  Sign   Platform:   TPLINK_SOHO_Cloud_Device
+
+  Device Type:    TPLINK
+
+  Please Input Sign Result: ___________________________________________
+
+==========================================================================
+########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:07] cbiz_save_usage_biz_token():493 - [CBIZ]save ipc_storage_biz_token at timestamp 1766319727 and expire 1814400.
+[2025-12-21 20:22:08] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:09] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+########## pird recv pir det msg from 7682 ########
+[2025-12-21 20:22:10] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+[2025-12-21 20:22:11] people_visit_polling_handle():59 - [PEOPLE_VISIT] [ERROR]snap_switch = 1, event_status = 0, snap_switch_expire = -1.
+########## pird recv pir det msg from 7682 ########
